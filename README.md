@@ -10,6 +10,7 @@ President of [DRV Staffing](https://www.drvstaffing.com/), a legal and professio
 - [Free Legal Help Finder](https://freelegalhelpfinder.com/) - A directory of legal aid organizations, pro bono lawyers and free legal answers in all 50 states and DC.
 - [Employment Docket](https://employmentdocket.com/) - A daily index of newly filed U.S. employment lawsuits from public sources.
 - [Court Decisions Tracker](https://courtdecisionstracker.com/) - New Supreme Court and federal appeals court decisions explained in plain English.
+- [DRV Resume Desk](https://tailorresumetojob.com/) - Paste a job posting link and tailor your resume to that job.
 
 ## Business and Startup Tools
 
@@ -56,6 +57,7 @@ President of [DRV Staffing](https://www.drvstaffing.com/), a legal and professio
 - [Volunteer Index](https://volunteerfinderusa.com/) - U.S. organizations from the IRS exempt-organization file, plus public lands listings from Volunteer.gov.
 - [Run for Office](https://howtorunforoffice.com/) - A free field guide to filing for local office in the United States.
 - [Antisemitism on Campus](https://antisemitismoncampus.org/) - A place to report antisemitism on campus and find a guided path to reporting and legal help.
+- [Free AI SEO Tool](https://freeaiseotool.com/) - Rewrite a page's title, meta description and intro to earn the click.
 
 ## New: free public-data tools and calculators
 
